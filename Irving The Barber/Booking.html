@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Book your appointment with Irving the Barber.">
+    <title>Irving the Barber - Booking</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Irving the Barber</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="showcase.html">Showcase</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Book Your Appointment</h2>
+    <form action="#" method="POST">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required>
+        <label for="date">Date:</label>
+        <input type="date" id="date" name="date" required>
+        <label for="time">Time:</label>
+        <input type="time" id="time" name="time" required>
+        <label for="service">Service:</label>
+        <select id="service" name="service">
+            <option value="haircut">Haircut</option>
+            <option value="beard_trim">Beard Trim</option>
+            <option value="shave">Shave</option>
+        </select>
+        <input type="submit" value="Book Appointment">
+         <img src="image/irvlogo.jpg" alt="Irving Logo" class="logo">
+    </form>
+   
+    <h3>Availability Calendar</h3>
+    <table>
+        <tr>
+            <th>Date</th>
+            <th>Status</th>
+        </tr>
+        <tr>
+            <td>March 1</td>
+            <td>X (Fully Booked)</td>
+        </tr>
+        <tr>
+            <td>March 2</td>
+            <td>Available</td>
+        </tr>
+        <tr>
+            <td>March 3</td>
+            <td>X (Fully Booked)</td>
+        </tr>
+    </table>
+</main>
+
+    <footer>
+        <p>&copy; 2023 Irving the Barber. All rights reserved.</p>
+        <a href="mailto:irving@example.com">Email Us</a>
+    </footer>
+</body>
+</html>

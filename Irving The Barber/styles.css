@@ -1,0 +1,108 @@
+body {
+    font-family: 'Arial', sans-serif; /* Change this to a cool font if preferred */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #556B2F; /* Olive Green */
+    color: #fff; /* Text color */
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace; /* Change this to a cool font if preferred */
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold; /* Make links bold */
+}
+
+nav ul li a:hover {
+    background-color: #7C9A3D; /* Olive green hover */
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+main {
+    padding: 20px;
+    max-width: 800px; /* Center the content */
+    margin: auto; /* Centering */
+}
+
+footer {
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 10px 0;
+    position: relative; /* Adjust to avoid fixed positioning */
+}
+img {
+    max-width: 100%;
+    height: auto;/*maintain aspect ratio */
+    position: relative;
+    z-index: 10; /*adjust as needed*/
+}
+
+.image-gallery {
+    overflow:visible;
+    display: flex; /* or display: grids; */
+    justify-content: space-around; /* Space items evenly */
+    margin: 20px 0; /* Space above and below the gallery */
+    flex-wrap: wrap; /* Allow wrapping if using flexbox */
+}
+
+.main-image {
+    width: 30%; /* Adjust width as needed */
+    border-radius: 8px; /* Rounded corners */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); /* Shadow for depth */
+}
+
+.sample-gallery {
+    display: flex; /* Use flexbox for layout */
+    flex-wrap: wrap; /* Allow wrapping */
+    justify-content: space-between; /* Space items evenly */
+    margin: 20px 0; /* Space above and below the gallery */
+}
+
+.sample-image {
+    width: 30%; /* Adjust width as needed */
+    border-radius: 8px; /* Rounded corners */
+    margin-bottom: 20px; /* Space below each image */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3); /* Shadow for depth */
+}
+
+.video-container {
+    display: flex;
+    justify-content: center; /* Center the video */
+    margin: 20px; /* Space around the video */
+}
+
+.video-container video {
+    max-width: 100%; /* Ensures the video doesn't exceed the width of its container */
+    height: auto; /* Maintains aspect ratio */
+}
+
+.logo {
+    display: block;
+    margin: 0 auto 20px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #333333;
+}
